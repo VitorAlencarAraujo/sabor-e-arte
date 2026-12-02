@@ -1,0 +1,18 @@
+:root {
+    --color-brand-primary: #F9B838;
+    --color-text-dark: #000000;
+    --color-text-light: #F7EFE4;
+    --color-background-dark: #000000;
+
+
+    --color-text-body: var(--color-text-light);
+    --color-text-caption: var(--color-text-light);
+
+    --font-size-caption: 22px;
+
+
+    --font-family-caption: "Playfair", serif;
+
+    --font-size-btn-normal: 20px;
+    --font-family-btn-normal: "Playfair", serif;
+}

@@ -1,0 +1,41 @@
+@import url("./reset.css");
+@import url("./variables.css");
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px 78px;
+    background-color: var(--color-background-dark);
+    border-bottom: var(--color-brand-primary) 2px solid;
+}
+
+header nav ul {
+    display: flex;
+    gap: 54px;
+
+}
+
+
+header nav ul li a{
+    color: var(--color-text-caption);
+    font-size: var(--font-size-caption);
+    font-family: var(--font-family-caption);
+}
+
+header button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 39px;
+    border-radius: 50px;
+    background-color: var(--color-background-dark);
+    border: var(--color-brand-primary) 1px solid;
+    gap: 14px;
+}
+
+header button a {
+    color: var(--color-brand-primary);
+    font-size: var(--font-size-btn-normal);
+    font-family: var(--font-family-btn-normal);
+}
