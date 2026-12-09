@@ -39,3 +39,34 @@ header button a {
     font-size: var(--font-size-btn-normal);
     font-family: var(--font-family-btn-normal);
 }
+
+/* --------- HERO-SECTION --------- */
+
+.hero {
+    background-color: var(--color-background-dark);
+}
+
+.attractive-phrase-container {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.attractive-phrase-container p {
+    font-size: var(--font-size-caption);
+    font-family: var(--font-family-caption);
+    color: var(--color-brand-primary);
+}
+
+.horizontal-color-brand-line{
+    background-color: var(--color-brand-primary);
+    width: 77px;
+    height: 2px;
+}
+
+h1 {
+    font-family: var(--font-family-h1);
+    font-size: var(--font-size-h1);
+    color: var(--color-text-tittles);
+    width: 585px;
+}

@@ -4,14 +4,17 @@
     --color-text-light: #F7EFE4;
     --color-background-dark: #000000;
 
-
+    --color-text-tittles: var(--color-text-light);
     --color-text-body: var(--color-text-light);
     --color-text-caption: var(--color-text-light);
 
+    --font-size-h1: 75px;
+    --font-family-h1: "Playfair", serif;
+
+
     --font-size-caption: 22px;
-
-
     --font-family-caption: "Playfair", serif;
+
 
     --font-size-btn-normal: 20px;
     --font-family-btn-normal: "Playfair", serif;
