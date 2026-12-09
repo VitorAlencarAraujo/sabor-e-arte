@@ -126,5 +126,16 @@ h1 {
 
 }
 
+/* ---------- MENU SECTION ---------- */
+
+.menu {
+    background-color: var(--color-background-dark);
+}
+
+.menu-search input {
+
+    background: none;
+    border: var(--color-brand-primary) 2px solid;
 
 
+}
