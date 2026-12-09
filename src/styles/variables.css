@@ -11,6 +11,9 @@
     --font-size-h1: 75px;
     --font-family-h1: "Playfair", serif;
 
+    --font-size-body: 24px;
+    --font-family-body: "Pochaevsk", system-ui;
+
 
     --font-size-caption: 22px;
     --font-family-caption: "Playfair", serif;
@@ -18,4 +21,7 @@
 
     --font-size-btn-normal: 20px;
     --font-family-btn-normal: "Playfair", serif;
+
+    --font-size-btn-large: 24px;
+    --font-family-btn-large: "Playfair", serif;
 }

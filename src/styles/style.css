@@ -43,7 +43,16 @@ header button a {
 /* --------- HERO-SECTION --------- */
 
 .hero {
-    background-color: var(--color-background-dark);
+    background-image: url("../assets/images/hero/hero-img.png");
+    background-size: cover;
+    background-position: center;
+    padding: 144px 73px 192px 73px;
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+
 }
 
 .attractive-phrase-container {
@@ -52,7 +61,9 @@ header button a {
     align-items: center;
 }
 
-.attractive-phrase-container p {
+
+
+.attractive-phrase-container > p {
     font-size: var(--font-size-caption);
     font-family: var(--font-family-caption);
     color: var(--color-brand-primary);
@@ -68,5 +79,52 @@ h1 {
     font-family: var(--font-family-h1);
     font-size: var(--font-size-h1);
     color: var(--color-text-tittles);
-    width: 585px;
+    width: 780px;
+    font-weight: bolder;
+    line-height: 108%;
 }
+
+.h1-highlighted-letter{
+    font-size: 93px;
+}
+
+.h1-longer-text{
+    font-size: 89px;
+    letter-spacing: -0.5%;
+}
+
+.h1-longer-text-color-brand {
+    color: var(--color-brand-primary);
+}
+
+.hero-tittle-and-description-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hero-tittle-and-description-container p {
+    font-size: var(--font-size-body);
+    font-family: var(--font-family-body);
+    color: var(--color-text-light);
+    width: 468px;
+    opacity: 80%;
+}
+
+.hero-view-menu-btn {
+    background-color: var(--color-brand-primary);
+    padding: 16px 63px;
+    border-radius: 45px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-btn-large);
+    font-family: var(--font-family-btn-large);
+    color: var(--color-text-dark);
+    font-weight: bolder;
+    margin-top: 50px;
+
+}
+
+
+
