@@ -1,8 +1,11 @@
 :root {
     --color-brand-primary: #F9B838;
+    --color-gray: #1F1F1F;
     --color-text-dark: #000000;
     --color-text-light: #F7EFE4;
     --color-background-dark: #000000;
+
+    --color-background-elements: var(--color-gray);
 
     --color-text-tittles: var(--color-text-light);
     --color-text-body: var(--color-text-light);
