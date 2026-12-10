@@ -141,7 +141,7 @@ h1 {
 
 .menu-search input {
 
-    background: none;
+    background: var(--color-background-elements);
     border: #f9b93838 1px solid;
     border-radius: 35px;
     padding: 15px 16px 15px 36px;
