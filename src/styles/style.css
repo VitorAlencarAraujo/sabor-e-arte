@@ -5,9 +5,10 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 48px 78px;
+    padding: 25px 78px;
     background-color: var(--color-background-dark);
     border-bottom: var(--color-brand-primary) 2px solid;
+    
 }
 
 header nav ul {
@@ -27,7 +28,7 @@ header button {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 14px 39px;
+    padding: 7px 20px;
     border-radius: 50px;
     background-color: var(--color-background-dark);
     border: var(--color-brand-primary) 1px solid;
@@ -36,7 +37,7 @@ header button {
 
 header button a {
     color: var(--color-brand-primary);
-    font-size: var(--font-size-btn-normal);
+    font-size: var(--font-size-caption);
     font-family: var(--font-family-btn-normal);
 }
 
@@ -174,10 +175,15 @@ h1 {
     height: 148px;
     color: var(--color-text-light);
     display: flex;
+    gap: 10px;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     border-radius: 5px;
+}
+
+.menu-option-card i {
+    font-size: 50px;
 }
 
 .menu-option-card p {
