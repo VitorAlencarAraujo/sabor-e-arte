@@ -194,3 +194,35 @@ h1 {
     text-align: center;
 
 }
+
+/* ------- PRODUCTS ------- */
+
+.menu-products-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.menu-product {
+    background-color: var(--color-background-elements);
+    display: flex;
+    flex-direction: column;
+    padding: 36px 54px;
+    color: var(--color-text-light);
+    border-radius: 5px;
+}
+
+
+
+.menu-product-price-and-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu-product-price-and-info p {
+    font-size: var(--font-size-caption);
+}
+
+.menu-product-content {
+    display: flex;
+    flex-direction: column;
+}
