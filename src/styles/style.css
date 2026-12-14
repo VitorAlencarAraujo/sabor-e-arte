@@ -200,15 +200,21 @@ h1 {
 .menu-products-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
 }
 
 .menu-product {
     background-color: var(--color-background-elements);
     display: flex;
     flex-direction: column;
-    padding: 36px 54px;
+    padding: 36px;
     color: var(--color-text-light);
     border-radius: 5px;
+    gap: 5px;
+}
+
+.menu-product img { 
+    width: 110%;
 }
 
 
@@ -219,10 +225,38 @@ h1 {
 }
 
 .menu-product-price-and-info p {
+    font-family: var(--font-family-caption);
+    font-size: var(--font-size-body);
+    opacity: 74%;
+}
+
+.menu-product-info-stroke {
+    width: 26px;
+    height: 26px;
+    border: var(--color-text-light) solid 1px;
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 74%;
+}
+
+.menu-product-info-stroke p {
+    font-family: var(--font-family-caption);
     font-size: var(--font-size-caption);
+    
 }
 
 .menu-product-content {
     display: flex;
     flex-direction: column;
+    gap: 8px;
+}
+
+.menu-product-content h3{
+    font-style: italic;
+    font-size: var(--font-size-h3);
+    font-family: var(--font-family-h3);
+
 }
