@@ -70,11 +70,6 @@ header button a {
     color: var(--color-brand-primary);
 }
 
-.horizontal-color-brand-line{
-    background-color: var(--color-brand-primary);
-    width: 77px;
-    height: 2px;
-}
 
 h1 {
     font-family: var(--font-family-h1);
@@ -131,7 +126,7 @@ h1 {
 
 .menu {
     background-color: var(--color-background-dark);
-    padding: 20px 73px;
+    padding: 20px 73px 60px 73px;
 }
 
 .menu-content {
@@ -142,6 +137,7 @@ h1 {
 
 .menu-search {
     position: relative;
+    
 }
 
 .menu-search-icon {
@@ -174,6 +170,7 @@ h1 {
     transition: border 0.2s ease;  
     outline: none;  
     width: 100%;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 1);
 }
 
 
@@ -203,6 +200,8 @@ h1 {
     justify-content: center;
     align-items: center;
     border-radius: 5px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 1);
+
 }
 
 .menu-option-card p {
@@ -246,6 +245,8 @@ h1 {
     color: var(--color-text-light);
     border-radius: 5px;
     gap: 5px;
+
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 1);
 }
 
 .menu-product img { 
@@ -295,3 +296,9 @@ h1 {
     font-family: var(--font-family-h3);
 
 }
+
+
+
+
+
+
