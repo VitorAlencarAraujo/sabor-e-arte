@@ -77,7 +77,7 @@ h1 {
     color: var(--color-text-tittles);
     width: 780px;
     font-weight: bolder;
-    line-height: 108%;
+    line-height: 80px;
 }
 
 .h1-highlighted-letter{
@@ -86,7 +86,7 @@ h1 {
 
 .h1-longer-text{
     font-size: 89px;
-    letter-spacing: -0.5%;
+
 }
 
 .h1-longer-text-color-brand {
@@ -241,7 +241,7 @@ h1 {
     background-color: var(--color-background-elements);
     display: flex;
     flex-direction: column;
-    padding: 36px;
+    padding: 25px 36px 36px 36px;
     color: var(--color-text-light);
     border-radius: 5px;
     gap: 5px;
@@ -263,7 +263,7 @@ h1 {
 .menu-product-price-and-info p {
     font-family: var(--font-family-caption);
     font-size: var(--font-size-body);
-    opacity: 74%;
+    opacity: 80%;
 }
 
 .menu-product-info-stroke {
@@ -275,7 +275,7 @@ h1 {
     display: flex;
     align-items: center;
     justify-content: center;
-    opacity: 74%;
+    opacity: 80%;
 }
 
 .menu-product-info-stroke p {
@@ -296,6 +296,86 @@ h1 {
     font-family: var(--font-family-h3);
 
 }
+
+/* -------- SECTION: DISCOVER-OUR-RESTAURANT -------- */
+
+.discover-our-restaurant {
+    background-color: var(--color-background-dark);
+    padding: 40px 78px;
+}
+
+.discover-our-restaurant-content {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.discover-our-restaurant-text-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.discover-our-restaurant-container {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+}
+
+.discover-our-restaurant-tittle {
+    display: flex;
+    gap: 36px;
+    align-items: center;
+}
+
+.horizontal-color-brand-line{
+    background-color: var(--color-brand-primary);
+    width: 96px;
+    height: 2px;
+}
+
+.discover-our-restaurant-tittle h2 {
+    color: var(--color-brand-primary);
+    font-family: var(--font-family-caption);
+    font-size: var(--font-size-caption);
+}
+
+.discover-our-restaurant-text-content h3 { 
+    font-family: var(--font-family-h3);
+    font-size: 50px;
+    font-weight: bolder;
+    color: var(--color-text-light);
+    width: 577px;
+}
+
+.discover-our-restaurant-text-content h3 span {
+    color: var(--color-brand-primary);
+    font-size: 70px;
+    font-style: italic;
+    line-height: 30px;
+}
+
+.discover-our-restaurant-text-content p {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text-light);
+    opacity: 80%;
+    width: 547px;
+}
+
+.discover-our-restaurant-btn {
+    background-color: var(--color-brand-primary);
+    font-family: var(--font-family-btn-large);
+    font-size: var(--font-size-btn-large);
+    color: var(--color-text-dark);
+    border-radius: 30px;
+    padding: 15px 33px;
+}
+
+.restaurant {
+    transform: rotateX(deg);
+}
+
 
 
 
