@@ -301,13 +301,16 @@ h1 {
 
 .discover-our-restaurant {
     background-color: var(--color-background-dark);
-    padding: 40px 78px;
+    padding: 40px 78px 90px 78px;
 }
 
 .discover-our-restaurant-content {
     display: flex;
     flex-direction: column;
     gap: 45px;
+    justify-content: center;
+    align-items: flex-start;
+    
 }
 
 .discover-our-restaurant-text-content {
@@ -318,8 +321,7 @@ h1 {
 
 .discover-our-restaurant-container {
     display: flex;
-    gap: 80px;
-    align-items: center;
+    justify-content: space-between;
 }
 
 .discover-our-restaurant-tittle {
@@ -372,13 +374,109 @@ h1 {
     padding: 15px 33px;
 }
 
-.restaurant {
-    transform: rotateX(deg);
+.restaurant{
+    transform: rotate(8deg);
+    margin-right: 100px;
+    
 }
 
+/* ------ FINALLY THE FOOTER ------ */
 
+.footer-big-grass {
+    position: absolute;
+    top: -280px;
+    right: 78px;   
+}
 
+.footer {
+    position: relative;
+    background-color: var(--color-background-dark);
+    border-top: var(--color-brand-primary) solid 2px;
+    padding: 55px 78px;
 
+}
 
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 166px;
+}
 
+.footer p {
+    font-size: var(--font-size-caption);
+    font-family: var(--font-family-caption);
+    color: var(--color-text-light);
+    opacity: 80%;
+}
 
+.footer h2 {
+    color: var(--color-brand-primary);
+    font-family: var(--font-family-caption);
+    font-size: var(--font-size-caption);
+}
+
+.footer ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer ul li a {
+    font-size: var(--font-size-caption);
+    font-family: var(--font-family-caption);
+    color: var(--color-text-light);
+    opacity: 80%;
+}
+
+.footer-main-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-and-description {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.logo-and-description img {
+    width: 203px;
+    height: 53px;
+}
+
+.logo-and-description p{
+    width: 393px;
+}
+
+.footer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-btn {
+    background: none;
+    border: var(--color-brand-primary) solid 1px;
+    border-radius: 30px; 
+    padding: 9px 19px;
+
+    font-family: var(--font-family-btn-normal);
+    font-size: var(--font-size-btn-normal);
+    color: var(--color-brand-primary);
+}
+
+.footer-rights {
+    opacity: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-rights a {
+    color: var(--color-text-light);
+}
+
+.policy-and-terms {
+    display: flex;
+    gap: 20px;
+}
