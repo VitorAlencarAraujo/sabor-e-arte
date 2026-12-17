@@ -270,8 +270,15 @@ h1 {
     align-items: center;
     border-radius: 5px;
     box-shadow: 4px 4px 4px rgba(0, 0, 0, 1);
+    border: var(--color-background-elements) solid 1px;
 
+    transition: border ease 0.5s;
 }
+
+.menu-option-card:hover{
+    border: var(--color-brand-primary) solid 1px;
+}
+
 
 .menu-option-card p {
     font-family: var(--font-family-caption);
@@ -314,14 +321,19 @@ h1 {
     color: var(--color-text-light);
     border-radius: 5px;
     gap: 5px;
+    border: var(--color-background-elements) solid 1px;
 
     box-shadow: 4px 4px 4px rgba(0, 0, 0, 1);
+    transition: border ease 0.5s;
+}
+
+.menu-product:hover{
+    border: var(--color-brand-primary) solid 1px;
 }
 
 .menu-product img { 
     width: 110%;
 }
-
 
 
 .menu-product-price-and-info {
