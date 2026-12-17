@@ -49,14 +49,14 @@ header button a {
     background-size: cover;
     background-position: center;
     position: relative;
-    padding: 80px 73px 80px 73px;
+    padding: 80px 73px 160px 73px;
 }
 
 .hero-content{
     display: flex;
     flex-direction: column;
     position: relative;
-    z-index: 3;
+    z-index: 5;
 
 }
 
@@ -93,6 +93,7 @@ h1 {
 
 .h1-longer-text-color-brand {
     color: var(--color-brand-primary);
+    font-style: italic;
 }
 
 .hero-tittle-and-description-container {
@@ -131,11 +132,19 @@ h1 {
     z-index: 0;
 }
 
-.hero-big-grass {
+.hero-big-grass-left {
     position: absolute;
     left: -100px;
     bottom: -90px;
     transform: rotate(100deg);
+    z-index: 4;
+}
+
+.hero-big-grass-right {
+    position: absolute;
+    transform: rotate(-120deg);
+    right: -100px;
+    bottom: -250px;
     z-index: 2;
 }
 
@@ -172,6 +181,7 @@ h1 {
     position: absolute;
     left: 20px;
     top: 20px;
+    z-index: 3;
 }
 
 .menu-search button {
@@ -199,6 +209,9 @@ h1 {
     outline: none;  
     width: 100%;
     box-shadow: 4px 4px 4px rgba(0, 0, 0, 1);
+    position: relative;
+    z-index: 2;
+    
 }
 
 
