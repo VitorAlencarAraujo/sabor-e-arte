@@ -138,7 +138,21 @@ h1 {
     bottom: -90px;
     transform: rotate(100deg);
     z-index: 4;
+    animation: hero-big-grass-left-balancar 5s ease-in-out infinite alternate; 
 }
+
+@keyframes hero-big-grass-left-balancar {
+    0%, 100% {
+        transform: rotate(100deg); 
+    }
+    25% {
+        transform: rotate(105deg); 
+    }
+    75% {
+        transform: rotate(95deg); 
+    }
+}
+
 
 .hero-big-grass-right {
     position: absolute;
@@ -146,7 +160,21 @@ h1 {
     right: -100px;
     bottom: -250px;
     z-index: 2;
+    animation: hero-big-grass-right-balancar 4s ease-in-out infinite alternate; 
 }
+
+@keyframes hero-big-grass-right-balancar {
+    0%, 100% {
+        transform: rotate(-120deg); 
+    }
+    25% {
+        transform: rotate(-123deg); 
+    }
+    75% {
+        transform: rotate(-117deg); 
+    }
+}
+
 
 
 .section-transition {
@@ -163,7 +191,7 @@ h1 {
 
 .menu {
     background-color: var(--color-background-dark);
-    padding: 20px 73px 60px 73px;
+    padding: 20px 73px 80px 73px;
 }
 
 .menu-content {
@@ -343,7 +371,7 @@ h1 {
 .discover-our-restaurant {
     position: relative;
     background-color: var(--color-background-dark);
-    padding: 40px 78px 90px 78px;
+    padding: 80px 78px 100px 78px;
 }
 
 .discover-our-restaurant-content {
@@ -431,10 +459,10 @@ h1 {
     right: 78px;
     bottom: -30px;
     transform-origin: bottom-center;
-    animation: balancar 3s ease-in-out infinite alternate; 
+    animation: footer-big-grass-balancar 3s ease-in-out infinite alternate; 
 }
 
-@keyframes balancar {
+@keyframes footer-big-grass-balancar {
     from {
         transform: rotate(-4deg); 
     }
